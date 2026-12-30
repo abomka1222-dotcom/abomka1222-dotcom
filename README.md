@@ -1,6 +1,8 @@
-<!-- Animated Hero Banner -->
+<!-- Custom Repo-Hosted Hero Banner (100% Reliable) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=AHM%20Technologies&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Ahmed%20Mohamed%20%E2%80%A2%20Android%20%26%20Flutter%20App%20Studio&descAlignY=62&descSize=19&animation=fadeIn" alt="AHM Technologies Banner" />
+  <a href="https://ahm-technologies.pages.dev/">
+    <img width="100%" src="./assets/banner.svg" alt="AHM Technologies — Ahmed Mohamed" />
+  </a>
 </div>
 
 <!-- Animated Typing Tagline -->
@@ -116,7 +118,7 @@ I'm **Ahmed Mohamed**, an **Android & Flutter Developer** from **Egypt** and the
 
 </div>
 
-<!-- Animated Footer Wave -->
+<!-- Custom Repo-Hosted Footer Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer&text=Built%20with%20%E2%9D%A4%EF%B8%8F%20by%20Ahmed%20Mohamed%20%E2%80%A2%20AHM%20Technologies&fontSize=16&fontColor=FFFFFF&fontAlignY=72" alt="Footer" />
+  <img width="100%" src="./assets/footer.svg" alt="AHM Technologies Footer" />
 </div>

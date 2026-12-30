@@ -1,0 +1,18 @@
+<svg width="1200" height="90" viewBox="0 0 1200 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="1200" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B3B5E"/>
+      <stop offset="50%" stop-color="#0F1F4B"/>
+      <stop offset="100%" stop-color="#070B19"/>
+    </linearGradient>
+    <clipPath id="footRound">
+      <rect width="1200" height="90" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footRound)">
+    <rect width="1200" height="90" fill="url(#footGrad)"/>
+    <path d="M0 24 C 300 58, 620 0, 920 34 C 1060 48, 1140 20, 1200 28 L 1200 0 L 0 0 Z" fill="#38BDF8" fill-opacity="0.12"/>
+    <text x="600" y="54" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.8">Crafted with precision by Ahmed Mohamed  •  AHM Technologies  •  Egypt</text>
+    <rect x="1" y="1" width="1198" height="88" rx="15" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1.5"/>
+  </g>
+</svg>
